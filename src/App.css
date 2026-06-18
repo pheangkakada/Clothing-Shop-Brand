@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    padding: 0px 50px 0px 50px;
+    height: 1000vh;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* សម្រាប់ Chrome, Safari និង Opera */
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* សម្រាប់ IE និង Edge */
+  scrollbar-width: none;  /* សម្រាប់ Firefox */
+}
